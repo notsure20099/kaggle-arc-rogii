@@ -1,0 +1,11 @@
+{
+  "id": "notsure20099/rogii-anchor-baseline",
+  "title": "ROGII Anchor Baseline",
+  "code_file": "anchor_baseline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": ["rogii-wellbore-geology-prediction"]
+}

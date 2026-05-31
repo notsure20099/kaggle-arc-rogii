@@ -40,3 +40,12 @@ data/
 
 # Kaggle credentials
 kaggle.json
+.kaggle/
+
+# Outputs
+*.png
+submission.csv
+kaggle_output/
+
+# Temporary
+submit_v13/
